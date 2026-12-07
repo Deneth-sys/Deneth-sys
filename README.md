@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Denethra Perera
 
-<!--
-**Deneth-sys/Deneth-sys** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a computing student who enjoys coding, building things, and figuring out how technology works.
 
-Here are some ideas to get you started:
+Currently working on web development projects, improving my Python skills, and exploring cybersecurity.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I'm working with
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,js,html,css,mysql,git,vscode" />
+</p>
+
+### Find me here
+
+- Email: [your-email@example.com](mailto:your-email@example.com)
+- LinkedIn: [Your LinkedIn](your-linkedin-url)
+
+---
+
+*Learning as I go, building along the way.*
