@@ -10,11 +10,6 @@ Currently working on web development projects, improving my Python skills, and e
   <img src="https://skillicons.dev/icons?i=python,js,html,css,mysql,git,vscode" />
 </p>
 
-### Find me here
-
-- Email: [your-email@example.com](mailto:your-email@example.com)
-- LinkedIn: [Your LinkedIn](your-linkedin-url)
-
 ---
 
 *Learning as I go, building along the way.*
